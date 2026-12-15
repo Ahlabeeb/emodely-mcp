@@ -232,11 +232,11 @@ Tip: choose **Always allow** for eModely tools to avoid repeated approval prompt
 
 Example requests:
 
-> Estimate hourly cooling loads for a 40,000 m² office and retail development in Dubai, then size a water-cooled chiller plant for it.
+> Estimate hourly cooling loads for a 40,000 m² office and retail development in Madrid, then size a water-cooled chiller plant for it.
 
 > We operate a plant in Riyadh with four 400 TR air-cooled chillers, about 12 years old. Simulate a typical year and show where the energy goes.
 
-> For a new 2,000 TR district cooling plant in Abu Dhabi, compare a plant with chilled-water storage against one without, on energy, peak demand and lifecycle cost.
+> For a new 2,000 TR district cooling plant in Houston, compare a plant with chilled-water storage against one without, on energy, peak demand and lifecycle cost.
 
 > Fit a chiller curve set from this manufacturer performance table and run my plant with it.
 

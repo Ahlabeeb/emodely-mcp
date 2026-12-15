@@ -46,7 +46,7 @@ body:
     id: engine-weather
     attributes:
       label: Weather file the assistant reported
-      placeholder: Dubai, eModely library file
+      placeholder: Singapore, eModely library file
   - type: textarea
     id: errors
     attributes:
